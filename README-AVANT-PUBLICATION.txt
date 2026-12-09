@@ -1,0 +1,1 @@
+Compléter les champs entre crochets et vérifier le traitement réel des données avec Codex avant publication. Vérifier la ligne app-ads.txt avec AdMob et la publier à la racine du domaine, pas seulement dans le dépôt projet. Ne pas publier de secrets Firebase ou Cloudinary.
